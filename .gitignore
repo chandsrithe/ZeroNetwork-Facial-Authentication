@@ -1,0 +1,10 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & Local Logs
+.env
+*.log
+__pycache__/
